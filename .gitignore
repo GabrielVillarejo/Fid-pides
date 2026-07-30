@@ -1,2 +1,14 @@
 main
 *.exe
+obj/
+bin/
+*.o
+
+
+#arquivos temporarios e/ou backup
+*.bak
+*.swp
+*~
+
+#Pastas do vscode
+.vscode/
